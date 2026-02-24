@@ -1,0 +1,61 @@
+.form-container {
+  width: 100%;
+  max-width: 400px;
+}
+
+form {
+  background: #161616;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid #333;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.7);
+}
+
+.input-box {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0 2px 0;
+  background: #222;
+  border: 1px solid #444;
+  border-radius: 6px;
+  color: #fff;
+  box-sizing: border-box;
+}
+
+.input-box:focus {
+  border-color: #00bcd4; /* Cyan shine */
+  outline: none;
+}
+
+/* Error styling */
+.error {
+  color: #ff5252;
+  font-size: 0.75rem;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.radio-group {
+  margin: 15px 0;
+  display: flex;
+  gap: 20px;
+  color: #bbb;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: #00bcd4;
+  color: #000;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.btn:disabled {
+  background: #333;
+  color: #666;
+  cursor: not-allowed;
+}

@@ -1,1 +1,24 @@
-<p>reactive-demo works!</p>
+<div class="form-container">
+  <form [formGroup]="form" (ngSubmit)="onSubmit()"> <h2>Reactive Registration</h2>
+
+    <input class="input-box" placeholder="Username" formControlName="username"> <small class="error" *ngIf="isInvalid('username')">4-12 chars (letters/numbers/_)</small> <input class="input-box" type="email" placeholder="Email" formControlName="email"> <small class="error" *ngIf="isInvalid('email')">Enter a valid email</small> <input class="input-box" type="password" placeholder="Password" formControlName="password"> <small class="error" *ngIf="isInvalid('password')">8+ chars with upper, lower, number</small> <select class="input-box" formControlName="role"> <option *ngFor="let r of roles" [value]="r">{{ r }}</option> </select>
+
+    <div class="radio-group">
+      <label><input type="radio" value="male" formControlName="gender"> Male</label>
+      <label><input type="radio" value="female" formControlName="gender"> Female</label>
+    </div>
+
+    <select class="input-box" formControlName="status">
+      <option value="" disabled selected>Select Status</option>
+      <option value="permanent">Permanent</option>
+      <option value="probationary">Probationary</option>
+    </select>
+
+    <textarea class="input-box" placeholder="Notes/Comments" formControlName="comments"></textarea>
+
+    <button class="btn" type="submit" [disabled]="form.invalid">Submit</button> </form>
+
+  <div *ngIf="submitted" class="result-card">
+    <p>Success! Data logged to console.</p>
+  </div>
+</div>
