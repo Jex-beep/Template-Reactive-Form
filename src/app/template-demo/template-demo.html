@@ -1,0 +1,37 @@
+<div class="form-container">
+  <form #userForm="ngForm" (ngSubmit)="onSubmit()">
+    <h2>Template-Driven Form</h2>
+
+    <input type="text" name="username" [(ngModel)]="username" placeholder="Enter username" required class="input-box">
+
+    <input type="email" name="email" [(ngModel)]="email" placeholder="Enter email" required email class="input-box">
+
+    <input type="password" name="password" [(ngModel)]="password" placeholder="Enter password" required minlength="8" class="input-box">
+
+    <select name="role" [(ngModel)]="role" required class="input-box">
+      <option value="" disabled selected>Select role</option>
+      <option value="admin">Admin</option>
+      <option value="user">User</option>
+      <option value="guest">Guest</option>
+    </select>
+
+    <div class="radio-group">
+      <label><input type="radio" name="gender" [(ngModel)]="gender" value="male"> Male</label>
+      <label><input type="radio" name="gender" [(ngModel)]="gender" value="female"> Female</label>
+    </div>
+
+    <select name="status" [(ngModel)]="status" required class="input-box">
+      <option value="" disabled selected>Select Status</option>
+      <option value="permanent">Permanent</option>
+      <option value="probationary">Probationary</option>
+    </select>
+
+    <textarea name="comments" [(ngModel)]="comments" placeholder="Notes" class="input-box"></textarea>
+
+    <button type="submit" [disabled]="!userForm.valid" class="btn">Submit</button>
+  </form>
+
+  <div *ngIf="submitted" class="result-card">
+    <p>Welcome, {{ username }} ({{ status }})</p>
+  </div>
+</div>

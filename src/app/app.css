@@ -1,0 +1,40 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #0a0a0a;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+nav {
+  background: #161616;
+  padding: 1rem 2.5rem;
+  display: flex;
+  gap: 30px;
+  border-bottom: 1px solid #222;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.4);
+}
+
+nav a {
+  color: #00bcd4; /* Cyan shine */
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffffff;
+  text-shadow: 0 0 8px #00bcd4;
+}
+
+/* This is the area where your forms will appear */
+.form-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
